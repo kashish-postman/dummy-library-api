@@ -1,0 +1,22 @@
+{
+  "name": "dummy-library-api",
+  "version": "1.0.0",
+  "description": "Dummy CRUD API for managing books in a library",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "express",
+    "crud",
+    "api",
+    "library",
+    "books",
+    "dummy"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
